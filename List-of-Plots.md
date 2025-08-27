@@ -56,7 +56,9 @@ Plt_hist.mc | plt_hist.mc | Biological Reference Density-plot
   |   |  
 Plt_predict | plt_predict | Ob-Pred Recruit
 Plt_residual | plt_residual | Ob-Pred Recruit residual
+Plt_lnalphai | plt_lnalphai | lnalpha by Year: Time Variant Alpha model only
 
+Plt_SS | plt_SS | Ob-Pred Run (State-Space model only)
 
 
 </body>
