@@ -35,7 +35,7 @@ td
 	white-space:nowrap;
 	mso-rotate:0;}
 -->
-</style>
+
 </head>
 
 <body link="#467886" vlink="#96607D">
