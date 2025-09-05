@@ -52,13 +52,23 @@ Plt_SR | plt_SR | Spawner-Recruit
 Plt_yied | plt_yield | Spawer-Yield
 Plt_lnRS | plt_lnRS | Spawner-ln(R/S)
 Plt_MSY.mc | plt_MSY.mc | Spwaner-Recruit Overlay distribution
-Plt_kobe | plt_kobe | Kobe Plot
+Plt_kobe | plt_kobe | Kobe Plot (Run Data Only)
 Plt_hist.mc | plt_hist.mc | Biological Reference Density-plot
-  |   |  
+  |   |  Model Diagnosis 
 Plt_predict | plt_predict | Ob-Pred Recruit
 Plt_residual | plt_residual | Ob-Pred Recruit residual
-Plt_lnalphai | plt_lnalphai | lnalpha by Year: Time Variant Alpha model only
+Plt_lnalphai | plt_lnalphai | lnalpha by Year: (TVA Model option only )
 Plt_SS | plt_SS | Ob-Pred Run (State-Space model only)
+Plt_SS_Age | plt_SS_Age | Ob-Pred Run Age Comp (State-Space model only)
+Plt_SS_BAge | plt_SS_BAge | Ob-Pred Brood Recruit Age Comp (State-Space model only)
+  |   |  Profile Analysis
+Plt_Smsy_prof | plt_Smsy_prof | MSY Profile
+Plt_Smax_porf | plt_Smax_prof | RMAX Profile 
+Plt_msyprof_r | plt_msyprof_r | Optimal MSY profile illustrate fig
+Plt_maxyprof_r | plt_maxprof_r | Optimal RMAX profile illustrate fig
+Plt_yied.pg | plt_yied.pg | Yield curve overlay EG
+Plt_rec.pg | plt_rec.pg | Recruit curve overlay EG
+
 
 
 </body>
