@@ -93,7 +93,7 @@ Plt_sum_mse |  | MSE summary plot
 Plt_mse_rep |   | MSE plot for each replicate 
 Plt_freq_rep |   | MSE plot Frequecncy 
 Plt_rep_mse |  | MSE summary plot for each replicate
-Plt_Rec_EG | plt_Rec_EG | Expected Recruitment  distribution
+Plt_Rec_EG | | Expected Recruitment  distribution
 
 
 </body>
