@@ -48,6 +48,11 @@ Plt_runesc | plt_runesc | Run & Esc by  Year
 Plt_srt | plt_srt | Spawner & Recruit by Year
 Plt_hist.sry | plt_hist.sry | Spawner & Recruit Frequency
 Plt_hist.run | plt_hist.run | Run &  Esc Frequency
+  |   |  Escapement Only Analysis 
+Plt_prcnt | plt_prcnt | Percentile Analysis 
+Plt_risk | plt_risk | Risk Analysis
+Plt_risk2 | plt_risk2 | Esc vs Risk plot
+  |   |  SR Analysis 
 Plt_SR | plt_SR | Spawner-Recruit
 Plt_yied | plt_yield | Spawer-Yield
 Plt_lnRS | plt_lnRS | Spawner-ln(R/S)
@@ -75,7 +80,20 @@ Plt_yield_r | plt_yiedl_r | Optimal Yield profile illustrate fig
 Plt_rec_r | plt_rec_r | Optimal Recruit profile illustrate fig
 Plt_yied.gl | plt_yied.gl | Yield curve overlay EG
 Plt_rec.gl | plt_rec.gl | Recruit curve overlay EG
-
+  |   |  Custom Escapement Goal Range Analyses 
+Plt_msyprof_c | plt_msyprof_c | Custom MSY Profile range
+Plt_maxprof_c | plt_maxprof_c | Custom RMAX Profile range
+Plt_yield_cg | plt_yield_cg | Yield curve overly EG 
+Plt_Yield_EG | plt_Yield_EG | Expected Yield distribution
+Plt_rec_cg | plt_rec_cg | Recruit curve overly EG 
+Plt_Rec_EG | plt_Rec_EG | Expected Recruitment  distribution
+ |   |  MSE Analysis
+Plt_mse |   | MSE plot 
+Plt_sum_mse |  | MSE summary plot 
+Plt_mse_rep |   | MSE plot for each replicate 
+Plt_freq_rep |   | MSE plot Frequecncy 
+Plt_rep_mse |  | MSE summary plot for each replicate
+Plt_Rec_EG | plt_Rec_EG | Expected Recruitment  distribution
 
 
 </body>
