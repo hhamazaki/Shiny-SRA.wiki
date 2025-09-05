@@ -68,6 +68,13 @@ Plt_msyprof_r | plt_msyprof_r | Optimal MSY profile illustrate fig
 Plt_maxyprof_r | plt_maxprof_r | Optimal RMAX profile illustrate fig
 Plt_yied.pg | plt_yied.pg | Yield curve overlay EG
 Plt_rec.pg | plt_rec.pg | Recruit curve overlay EG
+  |   |  Yield Recruit Analysis
+Plt_yield_prof | plt_yiedl_prof | Yield Profile
+Plt_rec_porf | plt_rec_prof | Recruit Profile 
+Plt_yield_r | plt_yiedl_r | Optimal Yield profile illustrate fig
+Plt_rec_r | plt_rec_r | Optimal Recruit profile illustrate fig
+Plt_yied.gl | plt_yied.gl | Yield curve overlay EG
+Plt_rec.gl | plt_rec.gl | Recruit curve overlay EG
 
 
 
